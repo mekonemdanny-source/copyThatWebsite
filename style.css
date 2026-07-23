@@ -1,0 +1,149 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+
+/* Header */
+.header {
+    height: 70px;
+    background-color: #eeeeee;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    border-bottom: 1px solid black;
+}
+
+
+/* Logo */
+.logo {
+    font-size: 35px;
+    font-weight: bold;
+
+    border: 2px solid black;
+    padding: 5px 15px;
+}
+
+
+/* Navigation */
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+
+/* Order button */
+.order {
+    background-color: #ffcc00;
+    padding: 10px 20px;
+    border: 1px solid black;
+}
+
+
+/* Main section */
+.main {
+    display: flex;
+    height: 400px;
+}
+
+
+/* Big image */
+.big-image {
+    width: 60%;
+
+    background-color: #dddddd;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Welcome section */
+.welcome {
+    width: 40%;
+
+    padding: 50px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+/* Button */
+.button {
+    background-color: #ffcc00;
+
+    padding: 10px 20px;
+
+    border: 1px solid black;
+
+    width: 100px;
+
+    text-align: center;
+}
+
+
+/* Featured section */
+.featured {
+    padding: 40px;
+
+    text-align: center;
+}
+
+
+/* Items */
+.items {
+    display: flex;
+    justify-content: space-around;
+}
+
+
+/* Item boxes */
+.item {
+    width: 25%;
+
+    border: 1px solid black;
+
+    padding: 20px;
+}
+
+
+/* Food image  */
+.image {
+    height: 150px;
+
+    background-color: #dddddd;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Deals */
+.deals {
+    padding: 50px;
+
+    text-align: center;
+
+    background-color: #eeeeee;
+}
+
+
+/* Footer */
+.footer {
+    padding: 30px;
+
+    text-align: center;
+
+    background-color: #dddddd;
+}
+
+h2 {
+    display:flex;
+    text-align:center;
+}
